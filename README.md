@@ -69,6 +69,10 @@ This project was built as part of a **website clone assignment**, evaluated on:
 
 ### Project preview
 
+https://github.com/user-attachments/assets/6cf4c0cf-4ee7-48d6-99a2-1468e9cb2fd1
+
+
+
 
 
 
